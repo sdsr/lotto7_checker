@@ -1,0 +1,1 @@
+# lotto7_checker
